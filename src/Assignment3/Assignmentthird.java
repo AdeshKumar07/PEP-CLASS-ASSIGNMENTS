@@ -11,7 +11,6 @@ interface MyList<T> {
     boolean isEmpty();
 }
 
-// Fixed: Added generic type <T> to interface implementation
 class MyArrayList<T> implements MyList<T> {
     int size;
     int cap;
@@ -198,3 +197,4 @@ class Assignmentthird {
 
     }
 }
+
